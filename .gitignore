@@ -1,0 +1,21 @@
+# Visual Studio user/cache files
+.vs/
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+# Build outputs
+Debug/
+Release/
+x64/
+x86/
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.exe
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
